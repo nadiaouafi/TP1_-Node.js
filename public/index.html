@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recettes TheMealDB</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/details.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+ 
+  <nav>
+      <ul>
+          <li><a href="#" onclick="showSection('home')">Accueil</a></li>
+          <li><a href="#" onclick="showSection('recipes')">Recettes</a></li>
+          <li><a href="#" onclick="showSection('about')">À propos</a></li>
+      </ul>
+  </nav>
+
+ 
+  <section id="home" class="active">
+      <h1>Bienvenue sur notre site de recettes !</h1>
+      <p>Régalez-vous avec nos recettes saines et rapides.</p>
+      <h2>Nos Recettes</h2>
+      <button id="loadRecipesBtn">Charger des recettes</button>
+  </section>
+
+ 
+  <section id="recipes" class="hidden">
+      <h1>Liste des recettes</h1>
+      <div id="recipesContainer" class="recipes-grid"></div>
+  </section>
+
+ 
+  <section id="about" class="hidden">
+      <h1>À propos</h1>
+      <p>Ce site vous propose des recettes provenant de <a href="https://www.themealdb.com/" target="_blank">TheMealDB</a>.</p>
+  </section>
+
+</body>
+</html>

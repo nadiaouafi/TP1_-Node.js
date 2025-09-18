@@ -1,0 +1,46 @@
+{
+  "meals": [
+    {
+      "idMeal": "52768",
+      "strMeal": "Apple Frangipan Tart",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strInstructions": "Preheat the oven to 200C/180C Fan/Gas 6...",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg",
+      "strTags": "Tart,Baking,Fruity",
+      "strYoutube": "https://www.youtube.com/watch?v=rp8Slv4INLk",
+      "strIngredient1": "digestive biscuits",
+      "strIngredient2": "butter",
+      "strIngredient3": "Bramley apples"
+    },
+    {
+      "idMeal": "52893",
+      "strMeal": "Apple & Blackberry Crumble",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strInstructions": "Heat oven to 190C/170C fan/gas 5...",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
+      "strTags": "Pudding",
+      "strYoutube": "https://www.youtube.com/watch?v=4vhcOwVBDO4",
+      "strIngredient1": "Plain Flour",
+      "strIngredient2": "Caster Sugar",
+      "strIngredient3": "Butter"
+    },
+    {
+      "idMeal": "53049",
+      "strMeal": "Apam balik",
+      "strCategory": "Dessert",
+      "strArea": "Malaysian",
+      "strInstructions": "Mix milk, oil and egg together...",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg"
+    },
+    {
+      "idMeal": "53050",
+      "strMeal": "Ayam Percik",
+      "strCategory": "Chicken",
+      "strArea": "Malaysian",
+      "strInstructions": "In a blender, add the ingredients for the spice paste...",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détails de la recette</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/details.js" defer></script>
+</head>
+<body>
+  <nav>
+    <ul>
+        <li><a href="#" onclick="showSection('home')">Accueil</a></li>
+        <li><a href="#" onclick="showSection('recipes')">Recettes</a></li>
+        <li><a href="#" onclick="showSection('about')">À propos</a></li>
+    </ul>
+</nav>
+
+  <section id="details">
+    <h1 id="recipe-name">Chargement...</h1>
+    <img id="recipe-img" alt="" style="max-width:300px; border-radius:10px;">
+    <h2>Ingrédients</h2>
+    <ul id="ingredients-list"></ul>
+    <h2>Instructions</h2>
+    <p id="instructions"></p>
+    <a href="index.html" class="back-btn">← Retour aux recettes</a>
+
+  </section>
+</body>
+</html>
+
